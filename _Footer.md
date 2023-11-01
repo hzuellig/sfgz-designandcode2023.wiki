@@ -1,0 +1,1 @@
+Materialien SFGZ 2023, Copyright SFGZ 2023, Hanna Züllig
