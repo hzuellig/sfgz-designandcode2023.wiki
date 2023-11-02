@@ -2,7 +2,7 @@
 :boom:  :boom:  :boom: 
 <br/>
 
-Ziel
+Ziele
 * Kennenlernen von Creative Coding und Generativem Design als Entwurfsmethoden
 * Neue Möglichkeit der Generierung von Bildmaterial/ interaktiven Animationen
 * Erweiterung der Kenntnisse zu Webtechnologien
