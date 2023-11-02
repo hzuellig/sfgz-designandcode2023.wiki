@@ -38,11 +38,6 @@ rect(0,0,20,30);//rotes Rechteck Mitte auf Koordinaten 0 des verschobenen und ro
 ```
 
 
-## Daniel Shiffmann erklärt
-https://www.youtube.com/watch?v=o9sgjuh-CBM&t=11s
-
-
-
 # Transformationen Beispiele
 Koordinatensystem transformieren (Rotation)
 * <a href="https://editor.p5js.org/belleville/sketches/3gaw9CGvN" target="_blank">Example rotating grid</a>
@@ -73,17 +68,13 @@ Bildnachweis Website Emma Kunz, https://www.emma-kunz.com/de/museum
 <img src="images/Mandala-Asia.jpeg" width="300"><br/>
 Bildnachweis: https://karmandala.de/blog/mandala-bedeutung-und-geschichte
 
-## Aufgabe
-Kreiere ein bewegtes Mandala. Benutze Variablen dazu, integriere Slider oder die Mausposition für die Interaktion. Überlege, wie du die aktuelle Uhrzeit integrieren kannst, stell dir vor, dein Mandala ist ein Lebewesen, das auf seine Umwelt reagiert.
-
 * SVG Export: 
 https://editor.p5js.org/hzuellig/sketches/ewlNSsa3c
 
 ## Steuerung 
 * <a href="https://editor.p5js.org/hzuellig/sketches/gKDZvnxju" target="_blank">Über Audio Input</a>
-* <a href="https://editor.p5js.org/hzuellig/sketches/KpQ2VyWEe" target="_blank">Über Scrolling</a>
 
-
+# Extended
 ## Block 3 Fun with Sinus, Cosinus and Noise
 <img src="images/flower.png" width="400"><br/>
 * <a href="https://setosa.io/ev/sine-and-cosine/" target="_blank">Sinus und Cosinus visuell dargestellt</a>
@@ -92,3 +83,15 @@ https://editor.p5js.org/hzuellig/sketches/ewlNSsa3c
 * <a href="https://editor.p5js.org/hzuellig/sketches/nvBcAd5i2" target="_blank">Spirale Step 1  (Bsp. Editor)</a>
 * <a href="https://editor.p5js.org/hzuellig/sketches/-5r9ybbUQ" target="_blank">Spirale Step 2  (Bsp. Editor)</a>
 * <a href="https://editor.p5js.org/hzuellig/sketches/Rl4aDC_wQ" target="_blank">Flower End  (Bsp. Editor)</a>
+
+## Aufgabe
+Kreiere ein bewegtes Mandala. Benutze Variablen dazu, integriere Slider oder die Mausposition für die Interaktion. Überlege, wie du den Sound in die Visualisierung integrieren kannst, stell dir vor, dein Mandala ist ein Lebewesen, das auf seine Umwelt reagiert. <br/><br/>
+
+Abgabe 16.11. 18:00 <br/>
+https://github.com/hzuellig/sfgz-designandcode2023/tree/main/reposStudierende <br/>
+Haupt Folder mit deinem Namen erstellen <br/>
+Beschriftung: Nachname_Vorname (ohne Sonderzeichen), d.h. z.Bsp. Ebnoether_Lukas <br/>
+Folder für Aufgabe 1, Beschriftung Aufgabe_1
+
+## Daniel Shiffmann erklärt
+https://www.youtube.com/watch?v=o9sgjuh-CBM&t=11s

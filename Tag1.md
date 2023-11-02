@@ -1,9 +1,3 @@
-## Rules and Language
-* <a href="https://github.com/hzuellig/weltformat2023/wiki/ExamplesCode" target="_blank">Start: 5 Beispiele von Codes</a>
-
-## Überblick, Arbeitsumgebung
-* <a href="https://github.com/hzuellig/sfgz-designandcode2023/wiki/Tag1-FirstSteps">Einführung, erste Übung</a>
-
 # Systemvariablen: Mausposition, Mausdrawings
 <img src="images/brush.png" width="400"><br/>
 * <a href="https://editor.p5js.org/hzuellig/sketches/rA5QYyX33" target="_blank">Mausposition abfragen (Bsp. Editor)</a>
@@ -12,6 +6,7 @@
 # Mouse Drawings
 
 <img src="images/brush-stroke.jpg" ><br/>
+
 ```js
 
 function draw(){
@@ -37,14 +32,14 @@ function draw() {
     ellipse(mouseX, mouseY, 10, 10);
 }
 ```
+## Zweite Übung
+Gestalte eine 'Pinsel', der sich je nach Position anders verhaltet, grösser, kleiner, transparenter, farbiger wird. 
 
-## Ein Bild importieren 
+## Ein Bild als Pinsel verwenden
 * <a href="https://editor.p5js.org/hzuellig/sketches/D77TIH5r3" target="_blank">Bildimport</a>
+* <a href="https://editor.p5js.org/hzuellig/sketches/gIeA8_qZy" target="_blank">Beispiel</a> 
 
-# Copy!
-https://p5js.org/reference/#/p5.Image/copy
-
-# Ein erstes Beispiel
+# Bildimport
 ```js
 let img;
 
@@ -58,21 +53,13 @@ function setup() {
 }
 
 function draw() {
-
+  //Referenz zu copy https://p5js.org/reference/#/p5.Image/copy 
+  // was bedeuten die 9 Parameter?
   copy(img, mouseX, mouseY, 100, 20, mouseX+10,mouseY+20, 100, 20);
   
 }
 
 ```
-
-## Ein Pixel Bild als Pinsel verwenden
-* Beispiel: https://editor.p5js.org/hzuellig/sketches/gIeA8_qZy
-
-## Eine Schrift als Pinsel verwenden
-* Beispiel: https://editor.p5js.org/hzuellig/sketches/gr4KSLf2Y
-
-## Zersetzen
-* https://editor.p5js.org/hzuellig/sketches/58wu8M8pt
 
 ## Einen Zustand exportieren 
 Bilder über Taste `s` speichern:
@@ -88,6 +75,6 @@ function keyReleased() {
 ## Komposition, Mousedrawing, Copy
 <img src="images/brush-2.png" width="400"><img src="images/copycopy.png" width="400">
 
-# Uebung Kreiere deine Regeln!
-Gestalte eine Komposition mit Slider aus dem Gelernten. Die Slider steuern, verändern Aspekte deiner Komposition. Baue eine Exportfunktion ein und wähle 3 Bilder aus.
+# Uebung 
+Erweitere deinen Mauspinsel, benutze ein Bild und exportiere drei ausgewählte Zeichnungen mit der obigen Funktion.
 

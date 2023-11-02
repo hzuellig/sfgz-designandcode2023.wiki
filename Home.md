@@ -4,8 +4,10 @@
 
 Ziel
 * Kennenlernen von Creative Coding und Generativem Design als Entwurfsmethoden
-* Vertraut werden mit JavaScript / p5.js und Grundkonzepten einer Programmiersprache (Variablen, Bedingungen, Schleifen)
+* Neue Möglichkeit der Generierung von Bildmaterial/ interaktiven Animationen
 * Erweiterung der Kenntnisse zu Webtechnologien
+* Vertraut werden mit Grundkonzepten einer Programmiersprache (Variablen, Bedingungen, Schleifen) anhand von p5.js (JavaScript)
+
 
 ***
 # Programm
@@ -13,6 +15,7 @@ Ziel
 * <a href="https://github.com/hzuellig/sfgz-designandcode2023/wiki/Tag1-FirstSteps">Intro, Arbeitsumgebung</a>
 * <a href="https://github.com/hzuellig/sfgz-designandcode2023/wiki/Tag1">Mausposition, Bilder laden</a>
 * <a href="https://github.com/hzuellig/sfgz-designandcode2023/wiki/Tag1-Variablen">Variablen</a>
+* <a href="https://github.com/hzuellig/sfgz-designandcode2023/wiki/Tag1-Slider">Variablen mit Slidern steuern</a>
 *** 
 
 
@@ -33,15 +36,15 @@ https://maedastudio.com/morisawa-10-2016/
 
 
 ## Briefing
-3 Abgaben/Übungen/Experimente<br/>
-Pro Übung eine HTML Seite mit Sketch und 3 ausgewählten Bildern, die damit generiert wurden.<br/><br/>
-
-Bei Creative Coding geht es um ein Spiel mit Code und Design und eine Einladung, die beiden Welten zu kombinieren. Anders als beim klassischen Programmieren sind Fehler beim Creative Coding nicht lästig, sondern willkommen, weil sie oft zu spannenden Ergebnissen führen, eine Idee in neue Richtungen lenken und mich Schritt für Schritt zu einem Ziel führen, das ich mir nie gesetzt habe. Dieser Prozess ist an sich schon sehr kreativ. (Patrick Hübner) <br/><br/>
-Creative Coding generiert eine eigene visuelle Sprache. Zeit, Interaktion und Veränderung sind wesentlich bei den Animationen, die live generiert werden. Die drei Abgaben basieren auf den gemeinsamen Übungen. Die Weiterentwicklungen können visuell künstlerisch sein oder bereits Richtung einer Anwendung gedacht werden: (Live-) Visualisierungen zu Musik, visuelle Sprachen im Zusammenhang mit Dynamik, Beweglichkeit für Produkte (Stoffe, Muster, Wetter) oder Prozesse (Organisation, Veränderung, Flexibilität) sind denkbar. Beispiele / Inspirationen findet ihr hier: https://github.com/hzuellig/sfgz-designandcode2023/wiki/BeispieleIntros
+Bei Creative Coding geht es um ein Spiel mit Code und Design und eine Einladung, die beiden Welten zu kombinieren. Anders als beim klassischen Programmieren sind Fehler beim Creative Coding nicht lästig, sondern willkommen, weil sie oft zu spannenden Ergebnissen führen, eine Idee in neue Richtungen lenken und mich Schritt für Schritt zu einem Ziel führen, das ich mir nie gesetzt habe. Dieser Prozess ist an sich schon sehr kreativ. (Patrick Hübner) <br/>
+Creative Coding generiert eine eigene visuelle Sprache. Zeit, Interaktion und Veränderung sind wesentlich bei den Animationen, die live generiert werden. <br/><br/>
+3 Abgaben, Weiterentwicklungen basierend auf den drei obigen Themen/Übungen<br/>
+Pro Übung eine HTML Seite mit eingebundenem Sketch und 3 ausgewählten Bildern, die damit generiert wurden abgeben (<a href="https://github.com/hzuellig/sfgz-designandcode2023/tree/main/reposStudierende" target="_blank">Github Repository</a>).<br/>
+Die drei Abgaben basieren auf den gemeinsamen Übungen. Die Weiterentwicklungen können visuell künstlerisch sein und als Entwicklung einer speziellen Bildsprache dienen. Oder sie können in Richtung einer Anwendung gedacht werden: (Live-) Visualisierungen zu Musik, visuelle Sprachen im Zusammenhang mit Dynamik, Beweglichkeit für Produkte (Stoffe, Muster, Wetter) oder Prozesse (Organisation, Veränderung, Flexibilität) sind denkbar. <br/>
 
 ## Bewertungskriterien
 * visuelle, inhaltliche und technische Experimentierfreudigkeit
-* Abwandlung von Ideen und eigene Ideen 
+* Abwandlung von Ideen und eigene Ideen, Fähigkeit zur individuellen Weiterentwicklung, Improvisation mit Gelerntem
 * gestalterische Qualität
 * Programmierkonzepte korrekt angewendet 
 * Präsentation, Reflexion

@@ -114,7 +114,7 @@ function mouseClicked(){
 Versucht einmal zu zweit, selber eine neue Variable zu deklarieren, einen Wert zuzuweisen und über Klick zu verändern. Die neue Variable kann eine Farbe bestimmen oder eine Transparenz oder Position. 
 Wie kannst du einen visuellen Rhythmus generieren?
 
-<img src="images/Parametrisierung.png" width="600">
+<img src="images/Parametrisierung.png" width="400">
 
 
 **Videos zur Repetition**

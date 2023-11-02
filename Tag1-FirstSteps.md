@@ -26,6 +26,11 @@ function draw() {
 Funktion setup wird einmal aufgerufen – dann wenn das Programm startet. Dort hinein gehören generelle Angaben, wie die Grösse der Zeichnungsfläche. <br/>
 Funktion draw wird standardmässig 60 Mal in der Sekunde aufgerufen. Dort kommen die Angaben, die sich verändern. Das Tempo kann über frameRate(1) verändert werden. So wird die Funktion draw bloss einmal in der Sekunde aufgerufen. <br/>
 
+### Referenz
+* https://p5js.org/reference
+
+* <a href="https://bmoren.github.io/p5js-cheat-sheet/de.html" target="_blank">Cheatsheet p5.js</a>
+
 ***
 ## Koordinatensystem
 Wie bei CSS ist auch bei p5.js der Nullpunkt des Koordinatensystems links oben. Die Massangaben sind in Pixel.<br/>
@@ -34,10 +39,6 @@ Wie bei CSS ist auch bei p5.js der Nullpunkt des Koordinatensystems links oben. 
 
 ***
 ## Farben und Formen
-### Referenz
-https://p5js.org/reference
-
-* <a href="https://bmoren.github.io/p5js-cheat-sheet/de.html" target="_blank">Cheatsheet p5.js</a>
 
 Wir können geometrische Formen mit Code zeichnen, indem wir Funktionen wie `line()`, `ellipse()`, `triangle()`, `rect()`, `arc()` verwenden. Die Funktionen stellt euch p5js zur Verfügung. Jede braucht spezielle Angaben, sogenannte Argumente.
 `line()` zum Beispiel benötigt, die x- und die y- Koordinate vom Anfangs- und vom Endpunkt. Das macht vier Argumente die der Funktion `line()` übergeben werden müssen und zwar in dieser Reihenfolge: x1,y1,x2,y2. 
@@ -100,7 +101,7 @@ Bis jetzt haben wir bloss mit schwarz, weiss und Grauwerten gearbeitet.<br/>
 Um Farben zu erzeugen können wir mit drei Argumenten die roten, grünen und blauen Anteile einer Farbe angeben. Die Farben beziehen sich auf RGB. Die drei Zahlen sind für die Werte von rot, grün und blau. Sie reichen von 0 bis 255 für jeden Farbkanal. 0 ist kein Anteil der Farbe, 255 voller Anteil. Versuchen wir es mit einer türkisfarbenen Farbe:
 
 `fill(0, 128, 128);`<br/>
-Farbräume RGB: https://www.khanacademy.org/partner-content/pixar/color/color-space/v/color6-final <br/>
+Ein vertieftes Tutorial zu Farbräumen : https://www.khanacademy.org/partner-content/pixar/color/color-space/v/color6-final <br/>
 
 
 ### Transparenz
