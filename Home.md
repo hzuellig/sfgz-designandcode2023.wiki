@@ -22,7 +22,7 @@ Ziele
 * Farben: https://tinyurl.com/yxk34t94
 * Vorgegebene Variablen: https://tinyurl.com/y3m3gokd
 * Eigene Variablen: https://tinyurl.com/y2xnkyqt
-* Map Funktion: https://www.youtube.com/watch?v=nicMAoW6u1g&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA
+* Map Funktion: https://tinyurl.com/2x8dphuj
 *** 
 
 
