@@ -25,11 +25,22 @@ Ziele
 * Map Funktion: https://tinyurl.com/2x8dphuj
 *** 
 
+## Tag 2
+* <a href="https://github.com/hzuellig/sfgz-designandcode2023/wiki/Tag2-Transformationen">Transformationen</a>
+* <a href="https://github.com/hzuellig/sfgz-designandcode2023/wiki/Tag2-Schleifen">Schleifen</a>
+* <a href="https://github.com/hzuellig/sfgz-designandcode2023/wiki/Tag2-Audio">Audio</a>
+* <a href="https://github.com/hzuellig/sfgz-designandcode2023/wiki/Tag2-RandomNoise">Randomness und Nois</a>
+
+### Videos
+* Transformationen: https://tinyurl.com/3t6ds9hm
+* Schleifen: https://tinyurl.com/ycyueu3
+* Sound: https://tinyurl.com/77fh5327
+* Random: https://tinyurl.com/36h9w327
+* Noise: https://tinyurl.com/3au7ek2p
+
+*** 
 
 # Überblick Übungen
-
-
-
 ## interaktive Mandalaflower (Steuerung über Audio)
 <img src="images/Mandala.png" width="400"><img src="images/flower.png" width="400"><br/>
 
