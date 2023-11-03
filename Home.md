@@ -16,6 +16,13 @@ Ziele
 * <a href="https://github.com/hzuellig/sfgz-designandcode2023/wiki/Tag1">Mausposition, Bilder laden</a>
 * <a href="https://github.com/hzuellig/sfgz-designandcode2023/wiki/Tag1-Variablen">Variablen</a>
 * <a href="https://github.com/hzuellig/sfgz-designandcode2023/wiki/Tag1-Slider">Variablen mit Slidern steuern</a>
+
+### Videos
+* Formen: https://tinyurl.com/yxvzdm89
+* Farben: https://tinyurl.com/yxk34t94
+* Vorgegebene Variablen: https://tinyurl.com/y3m3gokd
+* Eigene Variablen: https://tinyurl.com/y2xnkyqt
+* Map Funktion: https://www.youtube.com/watch?v=nicMAoW6u1g&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA
 *** 
 
 
