@@ -1,5 +1,4 @@
 # Interaktive Animation auf dem Web 
-* https://www.auraprotocol.com/
 * http://bi-scriptual.com/
 * https://ertdfgcvb.xyz/
 * https://iterations.online/
@@ -25,3 +24,4 @@
 
 # Datenvisualisierung
 * https://pudding.cool/2018/08/pockets/
+* http://www.visualcomplexity.com/vc/

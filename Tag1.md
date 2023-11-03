@@ -1,7 +1,7 @@
 # Systemvariablen: Mausposition, Mausdrawings
 <img src="images/brush.png" width="400"><br/>
 * <a href="https://editor.p5js.org/hzuellig/sketches/rA5QYyX33" target="_blank">Mausposition abfragen (Bsp. Editor)</a>
-* <a href="https://github.com/hzuellig/weltformat2023/wiki/MouseDrawings" target="_blank">Mouse Drawings</a>
+
 
 # Mouse Drawings
 

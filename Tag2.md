@@ -47,17 +47,16 @@ rect(0,0,20,30);//rotes Rechteck Mitte auf Koordinaten 0 des verschobenen und ro
 * <a href="https://editor.p5js.org/hzuellig/sketches/fOboPVVMs" target="_blank">Beispiel Step 2 (Steuerung über Klick)  (Bsp. Editor)</a>
 * <a href="https://editor.p5js.org/hzuellig/sketches/3kj70qvJy" target="_blank">Beispiel Step 3 (automatisches Hochzählen)  (Bsp. Editor)</a>
 
-* SVG Export: 
-https://editor.p5js.org/hzuellig/sketches/ewlNSsa3c
+
 
 ## Aufgabe
 Gestalte ein Mandala über Rotation von Formen. Stelle dir selber Herausforderungen: was wäre, wenn zwei Formen in unterschiedliche Richtungen drehen, was, wenn etwas grösser und kleiner wird, etc.? 
-Extended: Exportiere verschiedene Zustände als SVG, folge den Anweisungen im Beispiel oben.
+Extended: Exportiere verschiedene Zustände als SVG, folge den Anweisungen im Beispiel unten.
+* SVG Export: 
+https://editor.p5js.org/hzuellig/sketches/ewlNSsa3c
 
 ### Inspiration Mandalas, Flowers
 <img src="images/Mandala.png" width="400"><br/>
-* <a href="https://www.google.com/search?client=firefox-b-d&sca_esv=571523402&sxsrf=AM9HkKlp0D-Q2sgPnz1ahIh4yfnrGuZAnA:1696668433511&q=Emma+Kunz&tbm=isch&source=lnms&sa=X&ved=2ahUKEwi-tJ-6xuOBAxUyxAIHHZ_vCyIQ0pQJegQIDRAB&biw=1716&bih=928&dpr=2" target="_blank">Emma Kunz</a>
-* <a href="https://www.google.com/search?client=firefox-b-d&sca_esv=571523402&sxsrf=AM9HkKmLFl7sLmFk1KAAsF5nZHJPqgFMHg:1696668976241&q=joy+division+album+cover">Joy Division</a>
 
 <img src="images/EmmaKunz.jpg" ><br/>
 Bildnachweis Website Emma Kunz, https://www.emma-kunz.com/de/museum
@@ -76,6 +75,7 @@ Bildnachweis: https://karmandala.de/blog/mandala-bedeutung-und-geschichte
 ## Interaktion
 Du hast bereits die Interaktion über die Maus und über Slider kennengelernt. Das Mikrofon des Gerätes bietet eine weitere Möglichkeit. 
 * <a href="https://editor.p5js.org/hzuellig/sketches/gKDZvnxju" target="_blank">Über Audio Input</a>
+* <a href="https://p5js.org/examples/sound-mic-input.html" target="_blank">p5.js Sound Library, Beispiel Input Mikrofon </a>
 
 
 ## 1. Hauptaufgabe
@@ -91,7 +91,7 @@ Haupt Folder mit deinem Namen erstellen <br/>
 Beschriftung: Nachname_Vorname (ohne Sonderzeichen), d.h. z.Bsp. Ebnoether_Lukas <br/>
 Folder für Aufgabe 1, Beschriftung Aufgabe_1
 
-## Daniel Shiffmann erklärt
+## Daniel Shiffmann erklärt Transformationen
 https://www.youtube.com/watch?v=o9sgjuh-CBM&t=11s
 
 # Extended
