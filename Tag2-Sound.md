@@ -10,7 +10,7 @@ Entwickle dein Mandala weiter:
 Integriere Schritt für Schritt bisher Gelerntes, spiele mit Bewegungsverlauf, Variablen. Überlege, wie du den Sound in die Visualisierung integrieren kannst. Stell dir deine eigene Aufgabe, such dir Inspirationen, zum Beispiel unter den Stichworten Mandala, Flowers, VJing. Stelle ein Moodboard zusammen, studiere und analysiere die visuellen Muster. Spiel mit dem Tempo, überlege dir, welche Emotionen du suggerieren willst.
  <br/>
 
-Abgabe 16.11. 18:00 <br/>
+Abgabe 9.11. 18:00 <br/>
 https://github.com/hzuellig/sfgz-designandcode2023/tree/main/reposStudierende <br/>
 Haupt Folder mit deinem Namen erstellen <br/>
 Beschriftung: Nachname_Vorname (ohne Sonderzeichen), d.h. z.Bsp. Ebnoether_Lukas <br/>
