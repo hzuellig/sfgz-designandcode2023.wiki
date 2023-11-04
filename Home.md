@@ -38,6 +38,12 @@ Ziele
 * Random: https://tinyurl.com/36h9w327
 * Noise: https://tinyurl.com/3au7ek2p
 
+
+### Zwischenabgabe 16.11. 18:00
+https://github.com/hzuellig/sfgz-designandcode2023/tree/main/reposStudierende
+Haupt Folder mit deinem Namen erstellen
+Beschriftung: Nachname_Vorname (ohne Sonderzeichen), d.h. z.Bsp. Ebnoether_Lukas
+Folder für Aufgabe 1, Beschriftung Aufgabe_1
 *** 
 
 # Überblick Übungen
