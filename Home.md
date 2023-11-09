@@ -46,6 +46,19 @@ Beschriftung: Nachname_Vorname (ohne Sonderzeichen), d.h. z.Bsp. Ebnoether_Lukas
 Folder für Aufgabe 1, Beschriftung Aufgabe_1
 *** 
 
+### Tag 3
+* <a href="https://github.com/hzuellig/sfgz-designandcode2023/wiki/Tag3">Material Tag 3</a>
+
+### Videos
+* Verschachtelte Schleifen: https://www.youtube.com/watch?v=1c1_TMdf8b8
+* Trigonometrie: https://www.youtube.com/watch?v=znOBmOrtz_M
+
+### Zwischenabgabe 16.11. 18:00
+https://github.com/hzuellig/sfgz-designandcode2023/tree/main/reposStudierende
+Haupt Folder mit deinem Namen erstellen
+Folder für Aufgabe 2, Beschriftung Aufgabe_2
+*** 
+
 # Überblick Übungen
 ## interaktive Mandalaflower (Steuerung über Audio)
 <img src="images/Mandala.png" width="400"><img src="images/flower.png" width="400"><br/>
