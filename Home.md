@@ -104,3 +104,4 @@ Die drei Abgaben basieren auf den gemeinsamen Übungen. Die Weiterentwicklungen 
 ## Funktionen
 * <a href="https://setosa.io/ev/sine-and-cosine/" target="_blank">Sinus und Cosinus visuell dargestellt</a>
 * <a href="https://graphtoy.com/" target="_blank">Visualisierung von Graphischen Funktionen</a>
+* <a href="https://easings.net/">CSS Easing Funktionen in JavaScript</a>
