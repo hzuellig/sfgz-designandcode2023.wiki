@@ -1,6 +1,7 @@
 # Ablauf des Morgens
 
 * Finish Abgabe und Präsentation, Gelegenheit für Fragen und Support
+* Gelegenheit, Präsentation zu üben
 * 9:00 bis 11:15 Präsentationen je 10 Minuten, Bewertung der Präsentation durch die Klasse 
 * Abschluss: mündliche Austauschrunde zum Modul, was war gut, was könnte man verbessern? Ausfüllen Evalutation. 
 
