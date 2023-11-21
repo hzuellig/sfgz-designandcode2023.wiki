@@ -15,7 +15,7 @@ Die Präsentation ist eine Prozesspräsentation. Entsprechend interessieren uns 
 
 
 ## Quellen und Autorschaft referenzieren
-Es ist ok, mit Code von anderen zu arbeiten, darauf aufzubauen und zu lernen. 
+Es ist ok, mit Code von anderen oder ChatGPT zu arbeiten, darauf aufzubauen und zu lernen. 
 Aber wenn ihr grosse Bestandteile von Code, von anderen oder von ChatGPT benutzt, so solltet ihr auf die Quellen referenzieren. 
 Man macht das im Code selber, über einen Kommentar:
 ```js
