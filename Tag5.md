@@ -1,6 +1,7 @@
 # Ablauf des Morgens
 
 * Finish Abgabe und Präsentation, Gelegenheit für Fragen und Support
+* Gelegenheit, Präsentation zu üben
 * 9:00 bis 11:15 Präsentationen je 10 Minuten, Bewertung der Präsentation durch die Klasse 
 * Abschluss: mündliche Austauschrunde zum Modul, was war gut, was könnte man verbessern? Ausfüllen Evalutation. 
 
@@ -8,10 +9,10 @@
 ## Präsentation
 Die Präsentation ist eine Prozesspräsentation. Entsprechend interessieren uns hier neben den Abgaben speziell Erkenntnisse, Reflexionen zum individuellen Prozess. Wie bist du vorgegangen, was hat dir geholfen, wo bist du stolz, wo liegen Knacknüsse, wo siehst du Potential für dich in deiner Praxis? Versuche, dich nicht schlecht zu machen! Nimm die Zuhörer:innen mit auf einen ehrlichen, persönlichen Rückblick. 
 
-* Führe die Zuhörer:innen durch deine drei Abgaben. 
+* Führe die Zuhörer:innen durch deine drei Abgaben. Lass ihnen zuerst etwas Zeit, die Visualität auf sich wirken zu lassen. Und dann vermittle kurz, welche Emotionen, visuellen Referenzen, gestalterischen Themen leitend waren.
 * Zeige punktuell einen Einblick in den Code. Überlege dir vorher gut, was es ist. Überlege auch, wie du dieses Codestück gut erklären kannst, so dass deine Mitstudent:innen verstehen, was du gemacht hast!! Allenfalls Skizzen in die Präsentation einbauen.
 * Nimm uns mit in deine Reflexion (siehe oben)
-* Übe deine Präsentation mindestens 2 Mal laut und miss die Zeit. 
+* Übe deine Präsentation mindestens 2 Mal laut und miss die Zeit (max 10 Minuten)
 
 
 ## Quellen und Autorschaft referenzieren
