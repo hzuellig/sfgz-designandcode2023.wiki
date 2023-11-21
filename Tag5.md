@@ -11,7 +11,7 @@ Die Präsentation ist eine Prozesspräsentation. Entsprechend interessieren uns 
 * Führe die Zuhörer:innen durch deine drei Abgaben. Lass ihnen zuerst etwas Zeit, die Visualität auf sich wirken zu lassen. Und dann vermittle kurz, welche Emotionen, visuellen Referenzen, gestalterischen Themen leitend waren.
 * Zeige punktuell einen Einblick in den Code. Überlege dir vorher gut, was es ist. Überlege auch, wie du dieses Codestück gut erklären kannst, so dass deine Mitstudent:innen verstehen, was du gemacht hast!! Allenfalls Skizzen in die Präsentation einbauen.
 * Nimm uns mit in deine Reflexion (siehe oben)
-* Übe deine Präsentation mindestens 2 Mal laut und miss die Zeit. 
+* Übe deine Präsentation mindestens 2 Mal laut und miss die Zeit (max 10 Minuten)
 
 
 ## Quellen und Autorschaft referenzieren
