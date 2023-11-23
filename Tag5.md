@@ -14,6 +14,9 @@ Die Präsentation ist eine Prozesspräsentation. Entsprechend interessieren uns 
 * Nimm uns mit in deine Reflexion (siehe oben)
 * Übe deine Präsentation mindestens 2 Mal laut und miss die Zeit (max 10 Minuten)
 
+## Bewertung
+Link zur Bewertung der Präsentationen: <br/>
+https://docs.google.com/forms/d/e/1FAIpQLScgOd5u0oXhdPvpsS_ogf8HDmDA7QjXMceS0-Mmeg9Q8kf0ow/viewform?usp=sf_link
 
 ## Quellen und Autorschaft referenzieren
 Es ist ok, mit Code von anderen oder ChatGPT zu arbeiten, darauf aufzubauen und zu lernen. 
