@@ -5,6 +5,10 @@
 * 9:00 bis 11:15 Präsentationen je 10 Minuten, Bewertung der Präsentation durch die Klasse 
 * Abschluss: mündliche Austauschrunde zum Modul, was war gut, was könnte man verbessern? Ausfüllen Evalutation. 
 
+### Kurzinput
+Export als SVG (Weiterverarbeitung Print, Illustrator). Kommentiertes Beispiel. Beachtet auch das `index` File. Der Export funktioniert nur mit einer älteren Version von p5.
+* https://editor.p5js.org/hzuellig/sketches/ewlNSsa3c
+
 
 ## Präsentation
 Die Präsentation ist eine Prozesspräsentation. Entsprechend interessieren uns hier neben den Abgaben speziell Erkenntnisse, Reflexionen zum individuellen Prozess. Wie bist du vorgegangen, was hat dir geholfen, wo bist du stolz, wo liegen Knacknüsse, wo siehst du Potential für dich in deiner Praxis? Versuche, dich nicht schlecht zu machen! Nimm die Zuhörer:innen mit auf einen ehrlichen, persönlichen Rückblick. 
